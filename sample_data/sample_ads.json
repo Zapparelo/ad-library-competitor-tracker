@@ -1,0 +1,1021 @@
+[
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR17895316392261976065",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR17895316392261976065",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/18331661687939489405"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2026-08-31T11:20:28Z",
+    "lastShown": "2026-12-28T03:17:45Z",
+    "daysShown": 117,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, YouTube",
+    "euFirstShown": "2026-08-31",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 0,
+    "euImpressionsMax": 1000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2026-08-31",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "contextual",
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR12718077601512423425",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR12718077601512423425",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/12497911734633637542"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2026-07-13T12:54:11Z",
+    "lastShown": "2026-12-28T03:19:13Z",
+    "daysShown": 168,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2026-07-13",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 4000,
+    "euImpressionsMax": 5000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 4000,
+        "impressionsMax": 5000,
+        "firstShown": "2026-07-13",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 4000,
+        "impressionsMax": 5000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR02344691993428361217",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR02344691993428361217",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/2959271551146740394"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2026-09-04T16:24:43Z",
+    "lastShown": "2026-12-28T03:18:29Z",
+    "daysShown": 115,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2026-09-04",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 4000,
+    "euImpressionsMax": 5000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 4000,
+        "impressionsMax": 5000,
+        "firstShown": "2026-09-04",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 3000,
+        "impressionsMax": 4000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual",
+        "customer_lists"
+      ],
+      "excluded": [
+        "contextual",
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR11111705544421801985",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR11111705544421801985",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/16506582867502658973"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2026-06-02T19:21:14Z",
+    "lastShown": "2026-12-28T03:17:29Z",
+    "daysShown": 180,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, YouTube",
+    "euFirstShown": "2026-06-02",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 3000,
+    "euImpressionsMax": 4000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 3000,
+        "impressionsMax": 4000,
+        "firstShown": "2026-06-02",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 1000,
+        "impressionsMax": 2000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 1000,
+        "impressionsMax": 2000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "contextual",
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR08783067073593999361",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR08783067073593999361",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/10754422703129698996"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2024-06-14T04:27:26Z",
+    "lastShown": "2026-12-28T03:16:11Z",
+    "daysShown": 927,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2024-06-15",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 25000,
+    "euImpressionsMax": 30000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 25000,
+        "impressionsMax": 30000,
+        "firstShown": "2024-06-15",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 20000,
+        "impressionsMax": 25000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 2000,
+        "impressionsMax": 3000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR09864933171831767041",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR09864933171831767041",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/4031847831239958921"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2025-03-19T18:24:41Z",
+    "lastShown": "2026-12-28T03:14:48Z",
+    "daysShown": 557,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2025-03-19",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 400000,
+    "euImpressionsMax": 450000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 400000,
+        "impressionsMax": 450000,
+        "firstShown": "2025-03-19",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 80000,
+        "impressionsMax": 90000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 100000,
+        "impressionsMax": 125000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR13719007334569607169",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR13719007334569607169",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/3457053608397916931"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2025-11-18T14:30:23Z",
+    "lastShown": "2026-12-28T03:14:31Z",
+    "daysShown": 382,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2025-11-18",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 50000,
+    "euImpressionsMax": 60000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 50000,
+        "impressionsMax": 60000,
+        "firstShown": "2025-11-18",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 50000,
+        "impressionsMax": 60000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR16402371543830626305",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR16402371543830626305",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/15679090806781745443"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2024-07-11T19:43:42Z",
+    "lastShown": "2026-12-28T03:14:26Z",
+    "daysShown": 836,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2024-07-11",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 20000,
+    "euImpressionsMax": 25000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 20000,
+        "impressionsMax": 25000,
+        "firstShown": "2024-07-11",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 15000,
+        "impressionsMax": 20000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual",
+        "topics_of_interest",
+        "customer_lists"
+      ],
+      "excluded": [
+        "contextual",
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR05355563307438702593",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR05355563307438702593",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/6100610306495128345"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2025-03-19T18:27:28Z",
+    "lastShown": "2026-12-28T03:16:42Z",
+    "daysShown": 557,
+    "isActive": true,
+    "countries": [
+      "AT",
+      "CZ",
+      "DE",
+      "ES",
+      "GR",
+      "HR",
+      "IT",
+      "NL"
+    ],
+    "countriesText": "AT, CZ, DE, ES, GR, HR, IT, NL",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2025-03-19",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 400000,
+    "euImpressionsMax": 450000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "AT",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-04-05",
+        "lastShown": "2026-10-19"
+      },
+      {
+        "country": "CZ",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-03-30",
+        "lastShown": "2026-10-17"
+      },
+      {
+        "country": "DE",
+        "impressionsMin": 400000,
+        "impressionsMax": 450000,
+        "firstShown": "2025-03-19",
+        "lastShown": "2026-12-27"
+      },
+      {
+        "country": "ES",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-03-25",
+        "lastShown": "2026-10-05"
+      },
+      {
+        "country": "GR",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-04-13",
+        "lastShown": "2026-10-30"
+      },
+      {
+        "country": "NL",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-04-15",
+        "lastShown": "2026-11-07"
+      },
+      {
+        "country": "HR",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-04-17",
+        "lastShown": "2026-10-30"
+      },
+      {
+        "country": "IT",
+        "impressionsMin": 0,
+        "impressionsMax": 1000,
+        "firstShown": "2025-05-03",
+        "lastShown": "2026-11-05"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 40000,
+        "impressionsMax": 45000
+      },
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 200000,
+        "impressionsMax": 225000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  },
+  {
+    "platform": "google",
+    "status": "success",
+    "changeType": null,
+    "adId": "CR00376618956267454465",
+    "adUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873/creative/CR00376618956267454465",
+    "advertiserName": "Otto GmbH & Co. KGaA",
+    "advertiserId": "AR01275424606227791873",
+    "advertiserUrl": "https://adstransparency.google.com/advertiser/AR01275424606227791873",
+    "advertiserCountry": null,
+    "advertiserVerified": null,
+    "matchedInput": "otto.de",
+    "format": "text",
+    "adType": null,
+    "headline": null,
+    "longHeadline": null,
+    "bodyText": null,
+    "callToAction": null,
+    "displayUrl": "otto.de",
+    "landingUrl": null,
+    "imageUrls": [
+      "https://tpc.googlesyndication.com/archive/simgad/4527185945008562380"
+    ],
+    "videoUrl": null,
+    "youtubeUrl": null,
+    "logoUrl": null,
+    "previewUrl": null,
+    "variationCount": 1,
+    "firstShown": "2026-09-04T16:20:25Z",
+    "lastShown": "2026-12-28T03:15:53Z",
+    "daysShown": 115,
+    "isActive": true,
+    "countries": [
+      "DE"
+    ],
+    "countriesText": "DE",
+    "surfaces": [
+      "Google Search",
+      "Google Shopping",
+      "YouTube"
+    ],
+    "surfacesText": "Google Search, Google Shopping, YouTube",
+    "euFirstShown": "2026-09-04",
+    "euLastShown": "2026-12-27",
+    "impressionsTotal": null,
+    "euImpressionsMin": 30000,
+    "euImpressionsMax": 35000,
+    "euReach": null,
+    "impressionsByCountry": [
+      {
+        "country": "DE",
+        "impressionsMin": 30000,
+        "impressionsMax": 35000,
+        "firstShown": "2026-09-04",
+        "lastShown": "2026-12-27"
+      }
+    ],
+    "impressionsBySurface": [
+      {
+        "surface": "YouTube",
+        "surfaceCode": 5,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "Google Shopping",
+        "surfaceCode": 4,
+        "impressionsMin": 0,
+        "impressionsMax": 1000
+      },
+      {
+        "surface": "Google Search",
+        "surfaceCode": 3,
+        "impressionsMin": 20000,
+        "impressionsMax": 25000
+      }
+    ],
+    "targeting": {
+      "included": [
+        "demographics",
+        "geography",
+        "contextual"
+      ],
+      "excluded": [
+        "customer_lists"
+      ]
+    },
+    "paidBy": "Otto GmbH & Co. KGaA",
+    "beneficiary": null,
+    "detailsComplete": true,
+    "isNew": null,
+    "firstSeenByMonitor": null,
+    "errorCode": null,
+    "errorMessage": null,
+    "charged": true,
+    "scrapedAt": "2026-12-28T03:45:30Z"
+  }
+]
